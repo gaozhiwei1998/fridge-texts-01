@@ -6,6 +6,17 @@ The fridge as an accomplice, not an appliance: it relays the cake's message, quo
 """
 import os
 
+# Why this fridge text is built the way it is:
+# - The fridge acts as an accomplice relaying the
+#   leftover cake's message, not as an appliance.
+# - Quoting your own resolution back at you is the
+#   betrayal that makes the text sting.
+# - Again in the first sentence admits this is a
+#   nightly ritual, not a one-off weakness.
+# - We both did lands last because the fridge
+#   joining the laughter is the final twist.
+# - It fits the gate like a real 3 a.m. text:
+#   short, smug and impossible to argue with.
 LINE = "It's 3 a.m. again. The leftover cake is asking about you. I told it you said you'd 'be good this week.' It laughed. We both did."
 # Gate from the competition rules: entry.txt, 1-160 characters, UTF-8.
 GATE = 160
