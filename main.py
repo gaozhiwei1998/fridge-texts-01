@@ -7,7 +7,7 @@ The fridge as an accomplice, not an appliance: it relays the cake's message, quo
 import os
 
 LINE = "It's 3 a.m. again. The leftover cake is asking about you. I told it you said you'd 'be good this week.' It laughed. We both did."
-# Gate from the competition rules: entry.txt, 1-160 characters.
+# Gate from the competition rules: entry.txt, 1-160 characters, UTF-8.
 GATE = 160
 
 
